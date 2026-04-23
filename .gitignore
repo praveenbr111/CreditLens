@@ -1,0 +1,119 @@
+# ============================================================
+# CreditLens — .gitignore
+# What is visible on GitHub: SQL, notebook, Power BI,
+# Excel, docs, 1000-row sample data, README.
+# Everything else is hidden.
+# ============================================================
+
+
+# ============================================================
+# SCRIPTS FOLDER — HIDDEN
+# Generator script and any private scripts stay local only.
+# ============================================================
+scripts/
+
+
+# ============================================================
+# DATA — HIDDEN EXCEPT SAMPLE
+# Full CSV files are too large and private.
+# Only the 1000-row sample is allowed through.
+# ============================================================
+data/
+*.csv
+*.tsv
+*.parquet
+*.json
+!data/sample_transactions.csv
+
+
+# ============================================================
+# CREDENTIALS AND SECRETS — CRITICAL
+# Never commit passwords, keys, tokens, connection strings.
+# ============================================================
+*.env
+.env
+.env.*
+config.ini
+config.yaml
+config.yml
+secrets.json
+*credentials*
+*password*
+*secret*
+*token*
+*.key
+*.pem
+snowflake_config.py
+connection_strings.py
+
+
+# ============================================================
+# POWER BI TEMP FILES ONLY
+# The .pbix file itself IS committed (DirectQuery = small)
+# Only the auto-save temp files are hidden.
+# ============================================================
+*.pbix~
+*.pbit~
+
+
+# ============================================================
+# EXCEL TEMP FILES
+# Excel creates lock files when a file is open.
+# These must never be committed.
+# ============================================================
+~$*.xlsx
+~$*.xls
+~$*.xlsm
+*.xlk
+
+
+# ============================================================
+# PYTHON
+# ============================================================
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+venv/
+env/
+.venv
+ENV/
+*.egg-info/
+dist/
+build/
+
+
+# ============================================================
+# JUPYTER
+# ============================================================
+.ipynb_checkpoints/
+*/.ipynb_checkpoints/*
+
+
+# ============================================================
+# OPERATING SYSTEM
+# ============================================================
+.DS_Store
+.DS_Store?
+._*
+Thumbs.db
+Desktop.ini
+*~
+
+
+# ============================================================
+# IDE AND EDITORS
+# ============================================================
+.vscode/
+.idea/
+*.swp
+*.swo
+
+
+# ============================================================
+# LOGS AND TEMP FILES
+# ============================================================
+*.log
+*.tmp
+*.temp
+*.bak
